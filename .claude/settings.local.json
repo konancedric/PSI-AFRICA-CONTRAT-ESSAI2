@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan:*)",
+      "Bash(node -c:*)",
+      "Bash(dir \"c:\\xampp\\htdocs\\CONTRAT ESSAI 2\\resources\\views\\admin\\profil-visa\")",
+      "Bash(findstr:*)",
+      "Bash(dir /b:*)",
+      "Bash(composer dump-autoload:*)",
+      "Bash(copy:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
